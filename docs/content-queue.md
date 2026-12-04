@@ -36,7 +36,7 @@ Rules for the writing cron:
 
 ## Phase 3 — data & backups
 
-- [ ] `backup-strategy-321` — 3-2-1 rule applied to a homelab, what I back up and what I don't
+- [x] 2026-12-04 `backup-strategy-321` — 3-2-1 rule applied to a homelab, what I back up and what I don't
 - [ ] `proxmox-backup-server` — PBS setup, datastores, prune/verify/GC schedules that actually run
 - [ ] `untested-backup-is-a-lie` — restore test walkthrough: isolated restore, boot check, lessons
 - [ ] `offsite-encrypted-rclone` — rclone crypt to cloud storage, cron + flock, never two syncs at once
