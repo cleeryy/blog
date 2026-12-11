@@ -38,7 +38,7 @@ Rules for the writing cron:
 
 - [x] 2026-12-04 `backup-strategy-321` — 3-2-1 rule applied to a homelab, what I back up and what I don't
 - [x] 2026-12-08 `pbs-maintenance-schedules` — prune/GC/verify: who owns each schedule, what each one reads, and how to prove it ran
-- [ ] `untested-backup-is-a-lie` — restore test walkthrough: isolated restore, boot check, lessons
+- [x] 2026-12-11 `untested-backup-is-a-lie` — restore test walkthrough: isolated restore, boot check, lessons
 - [ ] `offsite-encrypted-rclone` — rclone crypt to cloud storage, cron + flock, never two syncs at once
 - [ ] `nas-layout` — datasets, NFS vs SMB, what lives on spinning rust vs SSD
 - [ ] `immich-photo-pipeline` — self-hosted google photos: backup flow, ML thumbs, storage math
