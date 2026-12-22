@@ -41,7 +41,7 @@ Rules for the writing cron:
 - [x] 2026-12-11 `untested-backup-is-a-lie` — restore test walkthrough: isolated restore, boot check, lessons
 - [x] 2026-12-15 `offsite-encrypted-rclone` — rclone crypt to cloud storage, cron + flock, never two syncs at once
 - [x] 2026-12-18 `nas-layout` — datasets, NFS vs SMB, what lives on spinning rust vs SSD
-- [ ] `immich-photo-pipeline` — self-hosted google photos: backup flow, ML thumbs, storage math
+- [x] 2026-12-22 `immich-photo-pipeline` — self-hosted google photos: backup flow, ML thumbs, storage math
 
 ## Phase 4 — identity & services
 
