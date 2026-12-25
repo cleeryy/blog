@@ -45,7 +45,7 @@ Rules for the writing cron:
 
 ## Phase 4 — identity & services
 
-- [ ] `sso-at-home-authentik` — why SSO even at home, OIDC vs forward-auth, protecting caddy vhosts
+- [x] 2026-12-25 `sso-at-home-authentik` — why SSO even at home, OIDC vs forward-auth, protecting caddy vhosts
 - [ ] `forgejo-at-home` — self-hosted git, runners, why forgejo-primary + github-mirror
 - [ ] `nextcloud-private-cloud` — what I sync, what I don't, webdav backups feeding the lab
 - [ ] `media-stack-jellyfin` — jellyfin + sonarr/radarr/prowlarr/qbit: the *arr request flow explained
